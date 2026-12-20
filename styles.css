@@ -1,0 +1,142 @@
+body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+
+
+.card {
+  position: relative;
+  padding: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #0b2a6b;
+  border-radius: 4px;
+}
+
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0b2a6b; /* Solid fill so scrolling content does not show through */
+  padding: 14px 24px;
+  display: flex;
+  gap: 20px;
+}
+
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.container {
+      position: relative;
+      width: 380px;
+      height: 360px;
+    }
+
+section{ 
+border: 1px solid blue;
+border-radius: 10px;
+margin: 100px;
+}
+
+.red{
+background-color: red;
+}
+
+.orange{
+background-color: orange;
+}
+
+.pink{
+position: relative;
+background-color: pink;
+top: 20px;
+left: 100px;
+}
+.blue{
+background-color: blue;
+}
+
+.violet{
+
+background-color: violet;
+top:0 ;
+left: 0;
+z-index: 1;
+}
+
+.green{
+background-color: green;
+top:0 ;
+left:10px ;
+
+z-index: 2;
+}
+
+.nice{
+
+background-color: violet;
+top:0 ;
+right: 10px;
+z-index:0 ;
+}
+
+
+.good{
+background-color: green;
+top:0 ;
+left:0px ;
+
+z-index: -1;
+}
+
+h2{
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+.word{
+color: black;
+padding: 20px;
+text-align: center;
+}
+
+.box {
+      position: absolute; /* Required for z-index to work */
+      margin: 100px;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      
+   }
+   
+   .back-to-top {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background: #0b2a6b;
+   color: #ffffff;
+   text-decoration: none;
+   font-weight: 700;
+   padding: 10px 14px;
+   border-radius: 10px;
+   }
